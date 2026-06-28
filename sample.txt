@@ -1,0 +1,2 @@
+Welcome to Zecpath Internship.
+Learning Python is fun!
